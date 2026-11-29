@@ -24,11 +24,15 @@ export const wedding = {
     nearby:
       "The Glass House is closer to Taling Chan station on the Red Line than to the other stops nearby. Taling Chan is not the most convenient way to arrive.",
     advice:
-      "Please go to Bang Wa BTS Station, then call a taxi — Grab or Bolt — from the station to the venue.",
+      "Please go to Bang Wa BTS Station, Exit 3, then call a taxi — Grab or Bolt — from the station to the venue.",
   },
   photos: {
     cover: "/images/couple.jpeg",
     venue: "/images/venue.jpeg",
+    venueArrival: [
+      { src: "/images/venue01.jpg", alt: "The No. 24 The Glass House sign beside the white gate" },
+      { src: "/images/venue02.jpg", alt: "The white gate and driveway as you arrive from the road" },
+    ],
     dressCode: "/images/dress-code.jpeg",
   },
   schedule: [
