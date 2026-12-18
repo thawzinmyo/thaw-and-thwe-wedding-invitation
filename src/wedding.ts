@@ -30,8 +30,8 @@ export const wedding = {
     cover: "/images/couple.jpeg",
     venue: "/images/venue.jpeg",
     venueArrival: [
-      { src: "/images/venue01.jpg", alt: "The No. 24 The Glass House sign beside the white gate" },
-      { src: "/images/venue02.jpg", alt: "The white gate and driveway as you arrive from the road" },
+      { src: "/images/primary_zone.jpeg", label: "Primary", alt: "The main room, set with long tables and the ceremony backdrop" },
+      { src: "/images/secondary_zone.jpeg", label: "Secondary", alt: "The glass room looking onto the garden tables" },
     ],
     dressCode: "/images/dress-code.jpeg",
   },

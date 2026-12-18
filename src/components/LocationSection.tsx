@@ -99,15 +99,15 @@ export function LocationSection() {
             </div>
             <div className="flex flex-col items-center gap-2 px-3 py-3">
               <div className="flex gap-2">
-                {["The sign", "The gate"].map((label, itemIndex) => (
+                {photos.map((item, itemIndex) => (
                   <button
-                    key={label}
+                    key={item.src}
                     type="button"
                     onClick={() => show(itemIndex)}
                     aria-pressed={itemIndex === index}
                     className={`rounded-full px-3 py-1.5 text-[0.68rem] tracking-[0.12em] uppercase ${itemIndex === index ? "bg-plum text-pearl" : "border border-plum/30 text-plum"}`}
                   >
-                    {label}
+                    {item.label}
                   </button>
                 ))}
               </div>
