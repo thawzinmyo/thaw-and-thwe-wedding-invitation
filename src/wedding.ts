@@ -24,7 +24,7 @@ export const wedding = {
     nearby:
       "Taling Chan Station on the Red Line is near for guests travelling on the Red Line, and a taxi is still needed from the station. Please check the most comfortable station before you come. Taking a taxi from Taling Chan Station may be difficult, so Bang Wa Station on the Silom Line or the MRT Blue Line may be the best way.",
     advice:
-      "Please go to Bang Wa Station on the Silom Line (Exit 3) or the MRT Blue Line, then call a taxi — Grab or Bolt — from the station to the venue. Station to venue takes approximately 10 minutes by car or motorbike. Don't try to walk as it is too far. Ha Ha Ha!",
+      "Please go to Bang Wa Station (Exit 3) on the Silom Line or the MRT Blue Line, then call a taxi — Grab or Bolt — from the station to the venue. Station to venue takes approximately 10 minutes by car or motorbike. Don't try to walk as it is too far. Ha Ha Ha!",
   },
   photos: {
     cover: "/images/couple.jpeg",
