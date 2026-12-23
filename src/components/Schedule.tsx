@@ -48,6 +48,42 @@ const drawings = {
       <path d="M32 36c-6 2-8 6-8 8M32 36c6 2 8 6 8 8" />
     </svg>
   ),
+  "wedding-exit": (
+    <svg viewBox="0 0 64 64" className="h-14 w-14" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true">
+      <path d="M12 50V28c0-12 40-12 40 0v22" />
+      <path d="M20 50V32c0-8 24-8 24 0v18" />
+      <circle cx="28" cy="30" r="3" />
+      <circle cx="38" cy="30" r="3" />
+      <path d="M28 33v12M38 33v12" />
+      <path d="M24 45h8M34 45h8" />
+      <circle cx="18" cy="22" r="1.4" />
+      <circle cx="32" cy="16" r="1.4" />
+      <circle cx="46" cy="22" r="1.4" />
+      <path d="M16 26c2 2 2 4 0 5M32 20c1 2 1 4 0 5M46 26c-2 2-2 4 0 5" />
+    </svg>
+  ),
+  bouquet: (
+    <svg viewBox="0 0 64 64" className="h-14 w-14" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true">
+      <circle cx="32" cy="22" r="6" />
+      <circle cx="22" cy="28" r="5" />
+      <circle cx="42" cy="28" r="5" />
+      <circle cx="27" cy="18" r="4" />
+      <circle cx="38" cy="18" r="4" />
+      <path d="M32 28v8" />
+      <path d="M24 36h16l-3 16H27Z" />
+      <path d="M28 40h8" />
+    </svg>
+  ),
+  "guest-exit": (
+    <svg viewBox="0 0 64 64" className="h-14 w-14" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true">
+      <path d="M14 50V18h22v32" />
+      <path d="M36 34h14" />
+      <path d="M44 28l8 6-8 6" />
+      <circle cx="30" cy="34" r="1.3" />
+      <rect x="40" y="16" width="14" height="10" rx="1.5" />
+      <circle cx="47" cy="21" r="2.4" />
+    </svg>
+  ),
 } as const;
 
 export function Schedule() {
