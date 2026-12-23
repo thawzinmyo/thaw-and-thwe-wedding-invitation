@@ -22,9 +22,9 @@ export const wedding = {
     "We recommend arriving a little early to settle 9:30 AM and main ceremony starts at 10:00 AM with your appreciated presence.",
   transport: {
     nearby:
-      "The Glass House is closer to Taling Chan station on the Red Line than to the other stops nearby. Taling Chan is not the most convenient way to arrive.",
+      "Taling Chan Station on the Red Line is near for guests travelling on the Red Line, and a taxi is still needed from the station. Please check the most comfortable station before you come. Taking a taxi from Taling Chan Station may be difficult, so Bang Wa Station on the Silom Line or the MRT Blue Line may be the best way.",
     advice:
-      "Please go to Bang Wa BTS Station, Exit 3, then call a taxi — Grab or Bolt — from the station to the venue. Station to venue takes approximately 10 minutes by car or motorbike. Don't try to walk as it is too far. Ha Ha Ha!",
+      "Please go to Bang Wa Station on the Silom Line (Exit 3) or the MRT Blue Line, then call a taxi — Grab or Bolt — from the station to the venue. Station to venue takes approximately 10 minutes by car or motorbike. Don't try to walk as it is too far. Ha Ha Ha!",
   },
   photos: {
     cover: "/images/couple.jpeg",
