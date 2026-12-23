@@ -123,6 +123,56 @@ body {
   display: none;
 }
 
+.transport-art svg {
+  max-height: 4.4rem;
+}
+
+@media (max-height: 780px) {
+  .transport-screen {
+    padding-top: 1.15rem;
+  }
+
+  .transport-title {
+    font-size: 2.35rem;
+  }
+
+  .transport-copy {
+    margin-top: 0.55rem;
+    font-size: 0.84rem;
+    line-height: 1.32;
+  }
+
+  .transport-advice {
+    margin-top: 0.4rem;
+  }
+
+  .transport-steps {
+    margin-top: 0.7rem;
+  }
+
+  .transport-join {
+    margin-top: 0.2rem;
+    margin-bottom: 0.2rem;
+    height: 0.85rem;
+  }
+
+  .transport-call {
+    margin-top: 0.65rem;
+    padding-top: 0.45rem;
+    padding-bottom: 0.45rem;
+    font-size: 0.98rem;
+  }
+
+  .transport-help {
+    margin-top: 0.3rem;
+  }
+
+  .transport-art svg {
+    max-height: 3.4rem;
+    margin-bottom: 0.15rem;
+  }
+}
+
 @media (max-height: 760px) {
   .hero-screen .hero-names {
     margin-top: 0.25rem;
