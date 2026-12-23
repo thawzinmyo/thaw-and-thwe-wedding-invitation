@@ -34,6 +34,7 @@ export const wedding = {
       { src: "/images/secondary_zone.jpeg", label: "Secondary", alt: "The glass room looking onto the garden tables" },
     ],
     dressCode: "/images/dress-code.jpeg",
+    guestPalette: "/images/DRESS_CODE.jpg",
   },
   schedule: [
     {

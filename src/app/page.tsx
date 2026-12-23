@@ -2,7 +2,7 @@ import { Accommodations } from "@/components/Accommodations";
 import { PageLace } from "@/components/Frames";
 import { Closing } from "@/components/Closing";
 import { Countdown } from "@/components/Countdown";
-import { DressCode } from "@/components/DressCode";
+import { DressCode, GuestDressCode } from "@/components/DressCode";
 import { EnvelopeOverlay } from "@/components/EnvelopeOverlay";
 import { CouplePortrait } from "@/components/CouplePortrait";
 import { HeroSection, LetterSection } from "@/components/HeroSection";
@@ -59,9 +59,14 @@ export default function HomePage() {
             <Schedule />
           </PageLace>
         </section>
-        <section className="invite-page">
+        <section className="invite-page" aria-label="Bride and groom">
           <PageLace motif="wat">
             <DressCode />
+          </PageLace>
+        </section>
+        <section className="invite-page" aria-label="Dress code">
+          <PageLace motif="house">
+            <GuestDressCode />
           </PageLace>
         </section>
         <Accommodations />
